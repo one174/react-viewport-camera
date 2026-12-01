@@ -1,0 +1,19 @@
+{
+  "name": "react-viewport-camera",
+  "version": "0.1.0",
+  "description": "A controlled React camera for panning and zooming a two-dimensional surface.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./src/index.js",
+    "./camera-math": "./src/camera-math.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  }
+}
