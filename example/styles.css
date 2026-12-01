@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+  color: #f3f6f6;
+  background: #131d24;
+  font-family: system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+  width: min(calc(100% - 2rem), 62rem);
+  margin: 3rem auto;
+}
+
+h1 { margin-block: 0 0.5rem; }
+p { margin-block: 0 1.5rem; color: #c1cdd1; }
+
+#camera-viewport {
+  position: relative;
+  height: clamp(22rem, 65vh, 36rem);
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  background: #192832;
+  border: 1px solid #455e6e;
+  border-radius: 0.75rem;
+}
+
+#camera-viewport.dragging { cursor: grabbing; }
+
+.plane { position: absolute; top: 50%; left: 50%; }
+
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible { outline: 2px solid #ffe08f; outline-offset: 3px; }
+button:disabled { color: #89999f; cursor: default; }
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--point-color);
+  border-radius: 0.3rem;
+  background: #192832;
+}
+
+.point[aria-pressed="true"] {
+  color: #131d24;
+  background: var(--point-color);
+}
+
+.controls {
+  position: absolute;
+  right: 0.75rem;
+  top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem;
+  border: 1px solid #536f81;
+  border-radius: 0.5rem;
+  background: #131d24;
+  cursor: default;
+  touch-action: auto;
+}
+
+.controls span { min-width: 3.5rem; text-align: center; }
+.controls button {
+  min-width: 2.2rem;
+  min-height: 2.2rem;
+  border: 1px solid #536f81;
+  border-radius: 0.25rem;
+  background: #192832;
+}
